@@ -1,0 +1,2 @@
+# watermark
+Generated image watermark
